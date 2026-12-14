@@ -230,6 +230,8 @@ Openresty provide Nginx + Lua builds for Windows Linux etc here.
 
 https://openresty.org/en/download.html
 
+https://sourceforge.net/projects/openresty.mirror/files/
+
 Nginx4windows has Windows specific builds with Lua here.
 
 http://nginx-win.ecsds.eu/
